@@ -1,6 +1,6 @@
 cask "e11-foundry" do
-  version "0.16.11"
-  sha256 "00504a0390a7a2b546bc089aff59688bdc9d59454ef76b49987bb7e7eb6b52b9"
+  version "0.16.12"
+  sha256 "660921f847309ac0a220ea4586bf935aa2e19328b3626f32d96d2820e6136c9d"
 
   url "https://github.com/engineering11/e11-foundry-release/releases/download/v#{version}/Foundry_#{version}_aarch64.dmg"
   name "Foundry"
